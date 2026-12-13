@@ -1,0 +1,5 @@
+Metric,Value
+Classification Accuracy,0.8133333333333334
+Regression MAE,1.5362833333333337
+Regression RMSE,1.9027618553916128
+Regression R2,0.5955749769765422
